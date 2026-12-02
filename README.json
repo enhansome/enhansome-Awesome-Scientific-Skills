@@ -65,11 +65,11 @@
                 "id": 1061953414,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1599,
+                "last_commit": "2026-12-01T23:11:29Z",
+                "open_issues": 1589,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202764,
+                "stars": 203349,
                 "topics": [
                   "agent-skills"
                 ]
@@ -92,7 +92,7 @@
                 "open_issues": 301,
                 "owner": "openai",
                 "repo": "skills",
-                "stars": 29236,
+                "stars": 29271,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:41.101Z"
@@ -109,11 +109,11 @@
                 "id": 1102903896,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T15:52:32Z",
+                "last_commit": "2026-12-01T18:36:25Z",
                 "open_issues": 88,
                 "owner": "huggingface",
                 "repo": "skills",
-                "stars": 11436,
+                "stars": 11456,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:41.101Z"
@@ -130,11 +130,11 @@
                 "id": 1127248221,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T17:09:03Z",
-                "open_issues": 65,
+                "last_commit": "2026-12-02T04:08:56Z",
+                "open_issues": 66,
                 "owner": "openclaw",
                 "repo": "clawhub",
-                "stars": 9569,
+                "stars": 9568,
                 "topics": [
                   "directory",
                   "skill"
@@ -162,10 +162,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-11-29T11:41:24Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "VoltAgent",
                 "repo": "awesome-openclaw-skills",
-                "stars": 54064,
+                "stars": 54075,
                 "topics": [
                   "agent-skills",
                   "awesome",
@@ -196,10 +196,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-04-28T19:30:24Z",
-                "open_issues": 975,
+                "open_issues": 978,
                 "owner": "travisvn",
                 "repo": "awesome-claude-skills",
-                "stars": 15984,
+                "stars": 15988,
                 "topics": [
                   "agentic-coding",
                   "anthropic",
@@ -232,7 +232,7 @@
                 "open_issues": 1943,
                 "owner": "ComposioHQ",
                 "repo": "awesome-claude-skills",
-                "stars": 80712,
+                "stars": 80815,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -268,10 +268,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-30T01:17:59Z",
-                "open_issues": 350,
+                "open_issues": 354,
                 "owner": "heilcheng",
                 "repo": "awesome-agent-skills",
-                "stars": 6447,
+                "stars": 6454,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -327,10 +327,10 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2026-11-28T05:13:56Z",
-                "open_issues": 378,
+                "open_issues": 382,
                 "owner": "obra",
                 "repo": "superpowers",
-                "stars": 330689,
+                "stars": 330747,
                 "topics": [
                   "ai",
                   "brainstorming",
@@ -357,10 +357,10 @@
                 "language": "JavaScript",
                 "license": null,
                 "last_commit": "2026-11-20T19:20:13Z",
-                "open_issues": 203,
+                "open_issues": 204,
                 "owner": "vercel-labs",
                 "repo": "agent-skills",
-                "stars": 35235,
+                "stars": 35321,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:41.101Z"
@@ -377,11 +377,11 @@
                 "id": 1106996539,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T07:04:38Z",
+                "last_commit": "2026-12-01T22:06:46Z",
                 "open_issues": 89,
                 "owner": "nextlevelbuilder",
                 "repo": "ui-ux-pro-max-skill",
-                "stars": 156335,
+                "stars": 157075,
                 "topics": [
                   "ai-skills",
                   "antigravity",
@@ -418,11 +418,11 @@
                 "id": 1135212071,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T17:57:51Z",
-                "open_issues": 99,
+                "last_commit": "2026-12-01T19:23:51Z",
+                "open_issues": 97,
                 "owner": "coreyhaines31",
                 "repo": "marketingskills",
-                "stars": 63593,
+                "stars": 63849,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -461,10 +461,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-04T19:47:27Z",
-                "open_issues": 132,
+                "open_issues": 134,
                 "owner": "agentskills",
                 "repo": "agentskills",
-                "stars": 27776,
+                "stars": 27814,
                 "topics": [
                   "agent-skills"
                 ]
@@ -484,10 +484,10 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2026-11-26T17:50:16Z",
-                "open_issues": 9,
+                "open_issues": 11,
                 "owner": "obsidianmd",
                 "repo": "obsidian-skills",
-                "stars": 55322,
+                "stars": 55669,
                 "topics": [
                   "agents",
                   "agentskills",
@@ -529,7 +529,7 @@
                 "open_issues": 59,
                 "owner": "muratcankoylan",
                 "repo": "Agent-Skills-for-Context-Engineering",
-                "stars": 18458,
+                "stars": 18470,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:41.101Z"
@@ -550,7 +550,7 @@
                 "open_issues": 3,
                 "owner": "ynulihao",
                 "repo": "AgentSkillOS",
-                "stars": 623,
+                "stars": 624,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:41.101Z"
@@ -571,7 +571,7 @@
                 "open_issues": 12,
                 "owner": "OthmanAdi",
                 "repo": "planning-with-files",
-                "stars": 28308,
+                "stars": 28320,
                 "topics": [
                   "agent-skills",
                   "autonomous-agents",
@@ -609,11 +609,11 @@
                 "id": 1134426800,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T12:54:36Z",
-                "open_issues": 10,
+                "last_commit": "2026-12-01T12:54:44Z",
+                "open_issues": 11,
                 "owner": "sickn33",
                 "repo": "agentic-awesome-skills",
-                "stars": 50610,
+                "stars": 50692,
                 "topics": [
                   "agent-skills",
                   "agentic-skills",
@@ -651,11 +651,11 @@
                 "id": 969302809,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T21:05:50Z",
-                "open_issues": 1372,
+                "last_commit": "2026-12-02T03:10:16Z",
+                "open_issues": 1396,
                 "owner": "hesreallyhim",
                 "repo": "awesome-claude-code",
-                "stars": 59112,
+                "stars": 59206,
                 "topics": [
                   "agent-skills",
                   "agentic-code",
@@ -692,11 +692,11 @@
                 "id": 1136590548,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T04:56:54Z",
-                "open_issues": 252,
+                "last_commit": "2026-12-01T22:33:12Z",
+                "open_issues": 258,
                 "owner": "affaan-m",
                 "repo": "ECC",
-                "stars": 313589,
+                "stars": 314700,
                 "topics": [
                   "ai-agents",
                   "anthropic",
@@ -735,7 +735,7 @@
                     "open_issues": 103,
                     "owner": "K-Dense-AI",
                     "repo": "scientific-agent-skills",
-                    "stars": 59063,
+                    "stars": 59221,
                     "topics": [
                       "agent-skills",
                       "ai-scientist",
@@ -754,48 +754,6 @@
                       "proteomics",
                       "scientific-computing",
                       "scientific-visualization"
-                    ]
-                  },
-                  "first_seen": "2026-08-28T20:10:41.101Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "jaechang-hits/scicraft",
-                  "description": "17 140 validated life-science computational skills for AI coding agents, with CI-validated structure and workflow-oriented references",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "197 bioinformatics & life science skills for Claude Code and AI agents — BixBench 92.0% accuracy. RNA-seq, single-cell, drug discovery, proteomics, and more. Powers OmicsHorizon.",
-                    "homepage": "https://omicshorizon.ai/en/",
-                    "id": 1160505943,
-                    "language": "Python",
-                    "license": "NOASSERTION",
-                    "last_commit": "2026-11-25T00:39:43Z",
-                    "open_issues": 7,
-                    "owner": "jaechang-hits",
-                    "repo": "SciAgent-Skills",
-                    "stars": 400,
-                    "topics": [
-                      "ai-agent",
-                      "bioinformatics",
-                      "biostatistics",
-                      "bixbench",
-                      "cheminformatics",
-                      "claude-code",
-                      "claude-plugin",
-                      "claude-skills",
-                      "computational-biology",
-                      "drug-discovery",
-                      "genomics",
-                      "life-sciences",
-                      "omicshorizon",
-                      "open-source",
-                      "proteomics",
-                      "rna-seq",
-                      "scientific-computing",
-                      "scientific-skills",
-                      "single-cell",
-                      "skills-library"
                     ]
                   },
                   "first_seen": "2026-08-28T20:10:41.101Z"
@@ -823,7 +781,7 @@
                     "open_issues": 11,
                     "owner": "K-Dense-AI",
                     "repo": "claude-scientific-writer",
-                    "stars": 2616,
+                    "stars": 2619,
                     "topics": [
                       "ai-agents",
                       "anthropic",
@@ -851,7 +809,7 @@
                     "open_issues": 2,
                     "owner": "HughYau",
                     "repo": "AcademicForge",
-                    "stars": 2677,
+                    "stars": 2679,
                     "topics": [
                       "ai",
                       "ai-for-research",
@@ -938,7 +896,7 @@
                     "open_issues": 0,
                     "owner": "Weizhena",
                     "repo": "Deep-Research-skills",
-                    "stars": 2633,
+                    "stars": 2637,
                     "topics": [
                       "claude-code",
                       "claude-code-skills",
@@ -1033,7 +991,7 @@
             "open_issues": 11,
             "owner": "K-Dense-AI",
             "repo": "claude-scientific-writer",
-            "stars": 2616,
+            "stars": 2619,
             "topics": [
               "ai-agents",
               "anthropic",
@@ -1113,7 +1071,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:17:52.639Z",
+    "last_updated": "2026-12-02T05:41:42.665Z",
     "original_repository_info": {
       "archived": false,
       "description": "An open, curated collection of Agent Skills for scientific research — clone it, use it, extend it!",
@@ -1125,7 +1083,7 @@
       "open_issues": 15,
       "owner": "InternScience",
       "repo": "Awesome-Scientific-Skills",
-      "stars": 609,
+      "stars": 610,
       "topics": [
         "agent-skills",
         "awesome-list",
